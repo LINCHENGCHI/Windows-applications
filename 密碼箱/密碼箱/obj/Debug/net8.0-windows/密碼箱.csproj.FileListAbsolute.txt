@@ -1,0 +1,16 @@
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\bin\Debug\net8.0-windows\密碼箱.exe
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\bin\Debug\net8.0-windows\密碼箱.deps.json
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\bin\Debug\net8.0-windows\密碼箱.runtimeconfig.json
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\bin\Debug\net8.0-windows\密碼箱.dll
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\bin\Debug\net8.0-windows\密碼箱.pdb
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.Form1.resources
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.dll
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\refint\密碼箱.dll
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.pdb
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\密碼箱.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\密碼箱\密碼箱\obj\Debug\net8.0-windows\ref\密碼箱.dll

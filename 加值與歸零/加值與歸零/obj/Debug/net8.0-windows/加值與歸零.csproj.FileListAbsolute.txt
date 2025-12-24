@@ -1,0 +1,16 @@
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\bin\Debug\net8.0-windows\加值與歸零.exe
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\bin\Debug\net8.0-windows\加值與歸零.deps.json
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\bin\Debug\net8.0-windows\加值與歸零.runtimeconfig.json
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\bin\Debug\net8.0-windows\加值與歸零.dll
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\bin\Debug\net8.0-windows\加值與歸零.pdb
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.Form1.resources
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.dll
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\refint\加值與歸零.dll
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.pdb
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\加值與歸零.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\加值與歸零\加值與歸零\obj\Debug\net8.0-windows\ref\加值與歸零.dll

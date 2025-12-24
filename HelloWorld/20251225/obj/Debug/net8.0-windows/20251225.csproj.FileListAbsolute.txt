@@ -1,0 +1,17 @@
+C:\Users\Administrator\Desktop\20251225\20251225\bin\Debug\net8.0-windows\20251225.exe
+C:\Users\Administrator\Desktop\20251225\20251225\bin\Debug\net8.0-windows\20251225.deps.json
+C:\Users\Administrator\Desktop\20251225\20251225\bin\Debug\net8.0-windows\20251225.runtimeconfig.json
+C:\Users\Administrator\Desktop\20251225\20251225\bin\Debug\net8.0-windows\20251225.dll
+C:\Users\Administrator\Desktop\20251225\20251225\bin\Debug\net8.0-windows\20251225.pdb
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\_20251225.Form1.resources
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.dll
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\refint\20251225.dll
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.pdb
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\20251225.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\ref\20251225.dll
+C:\Users\Administrator\Desktop\20251225\20251225\obj\Debug\net8.0-windows\_20251225.Properties.Resources.resources
